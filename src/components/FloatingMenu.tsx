@@ -13,9 +13,10 @@ function FloatingMenu() {
   }, [])
 
   const links = [
-    { to: '/',      label: 'Home'  },
-    { to: '/about', label: 'About' },
-    { to: '/test',  label: 'Test'  },
+    { to: '/',         label: 'Home'     },
+    { to: '/about',    label: 'About'    },
+    { to: '/projects', label: 'Projects' },
+    { to: '/test',     label: 'Test'     },
   ]
 
   return (
@@ -28,7 +29,15 @@ function FloatingMenu() {
 
         <div className="floating-dropdown">
           {links.map(({ to, label }) => (
-            <NavLink key={to} to={to} label={label} active={pathname === to} />
+            <NavLink
+              key={to}
+              to={to}
+              label={label}
+              active={
+                pathname === to ||
+                (to !== '/' && pathname.startsWith(`${to}/`))
+              }
+            />
           ))}
         </div>
       </div>

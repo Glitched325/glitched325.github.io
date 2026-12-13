@@ -1,0 +1,111 @@
+
+.projects-page {
+  padding-bottom: 100px;
+}
+
+/* Clickable project and writeup blocks */
+
+.project-block {
+  text-decoration: none;
+  color: inherit;
+  cursor: pointer;
+
+  transition:
+    background var(--ease),
+    box-shadow var(--ease);
+}
+
+/* Block content */
+
+.project-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  min-width: 0;
+}
+
+.project-content h3 {
+  font-family: var(--display);
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--text-h);
+  line-height: 1.4;
+  margin-bottom: 4px;
+  transition: color var(--ease);
+}
+
+.project-content p {
+  font-family: var(--mono);
+  font-size: 13px;
+  color: var(--text);
+}
+
+/* Arrow */
+
+.project-arrow {
+  color: var(--accent);
+  font-family: var(--mono);
+  font-size: 20px;
+  opacity: 0.45;
+  flex-shrink: 0;
+
+  transition:
+    opacity var(--ease),
+    transform var(--ease);
+}
+
+/* Hover and keyboard focus effects */
+
+.project-block:hover,
+.project-block:focus-visible {
+  background: var(--surface);
+  box-shadow: inset 3px 0 0 var(--accent);
+}
+
+.project-block:hover h3,
+.project-block:focus-visible h3 {
+  color: var(--accent);
+}
+
+.project-block:hover .project-arrow,
+.project-block:focus-visible .project-arrow {
+  opacity: 1;
+  transform: translateX(4px);
+}
+
+.project-block:hover .test-num,
+.project-block:focus-visible .test-num {
+  opacity: 1;
+}
+
+.project-block .test-num {
+  transition: opacity var(--ease);
+}
+
+.project-block:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: -2px;
+}
+
+/* Back button */
+
+.project-back {
+  margin-top: 28px;
+}
+
+/* Mobile styling */
+
+@media (max-width: 600px) {
+  .project-content {
+    gap: 12px;
+  }
+
+  .project-content h3 {
+    font-size: 16px;
+  }
+
+  .project-arrow {
+    font-size: 18px;
+  }
+}

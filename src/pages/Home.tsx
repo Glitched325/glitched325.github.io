@@ -15,9 +15,6 @@ function Home() {
         </p>
         <Link to="/about" className="cta-btn">About me →</Link>
       </div>
-      <div className="home-deco" aria-hidden="true">
-        <span className="deco-char">&lt;/&gt;</span>
-      </div>
     </section>
   )
 }

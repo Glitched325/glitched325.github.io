@@ -7,6 +7,9 @@ import About from './pages/About'
 import TestPage from './pages/TestPage'
 import NotFound from './pages/NotFound'
 import './styles/base.css'
+import Projects from './pages/Projects'
+import SecurityWriteups from './pages/SecurityWriteups'
+import InProgress from './pages/InProgress'
 
 function App() {
   return (
@@ -19,6 +22,15 @@ function App() {
             <Route path="/"      element={<Home />}     />
             <Route path="/about" element={<About />}    />
             <Route path="/test"  element={<TestPage />} />
+            <Route path="/projects" element={<Projects />} />
+            <Route
+              path="/projects/security-writeups"
+              element={<SecurityWriteups />}
+            />
+            <Route
+              path="/projects/in-progress"
+              element={<InProgress />}
+            />
             <Route path="*"      element={<NotFound />} />
           </Routes>
         </main>
