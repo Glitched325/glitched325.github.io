@@ -2,8 +2,8 @@ import '../styles/pages/About.css'
 
 function About() {
   const skills = [
-    'Web Development','Python','C','Java','C++','Rust','Swift',
-    'Linux','Windows Security',
+    'Web Development','Python','C','Rust',
+    'Linux Security','Windows Security','Penetration Testing'
   ]
   return (
     <section className="page about-page">
